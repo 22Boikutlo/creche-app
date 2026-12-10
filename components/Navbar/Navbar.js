@@ -1,5 +1,6 @@
 import { redirect } from "next/navigation";
 import { getUser, deleteSession } from "@/lib/session";
+import Link from "next/link";
 import styles from "./Navbar.module.css";
 
 // Runs on the server when "Log out" is pressed.
@@ -19,6 +20,7 @@ export default async function Navbar() {
 
       {/* Links to Children, Income, Expenses and Dashboard are added here
           as each page is built. The teacher will not get the money links. */}
+          <Link href="/children">Children</Link>
 
       <div className={styles.user}>
         <span>
