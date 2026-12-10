@@ -1,0 +1,6 @@
+.wrap { overflow-x: auto; margin-bottom: 32px; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e2e8e8; white-space: nowrap; }
+.table th { background: #f1f5f5; font-size: 14px; }
+.owing { color: #b91c1c; font-weight: 600; }
+.clear { color: #15803d; font-weight: 600; }
