@@ -1,7 +1,23 @@
-@import "tailwindcss";
+/* Styles shared by the whole site. Each component keeps its own
+   styles in its own folder (see components/). */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 body {
+  margin: 0;
   background: #ffffff;
   color: #0f172a;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+/* Page width used by every page */
+.container {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1.5rem;
 }
