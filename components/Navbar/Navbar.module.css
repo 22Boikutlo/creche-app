@@ -37,3 +37,12 @@
   outline: 2px solid #ffffff;
   outline-offset: 2px;
 }
+
+.link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.link:hover {
+  text-decoration: underline;
+}

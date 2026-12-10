@@ -20,7 +20,7 @@ export default async function Navbar() {
 
       {/* Links to Children, Income, Expenses and Dashboard are added here
           as each page is built. The teacher will not get the money links. */}
-          <Link href="/children">Children</Link>
+          <Link href="/children" className={styles.link}>Children</Link>
 
       <div className={styles.user}>
         <span>
