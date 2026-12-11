@@ -1,0 +1,5 @@
+.wrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e2e8e8; white-space: nowrap; }
+.table th { background: #f1f5f5; font-size: 14px; }
+.delete { background: none; border: 0; color: #b91c1c; cursor: pointer; text-decoration: underline; font-size: 14px; }

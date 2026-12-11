@@ -24,6 +24,7 @@ export default async function EditChildPage({ params }) {
         emergency_phone = ${f.emergency_phone || null},
         monthly_fee = ${Number(f.monthly_fee) || 0},
         enrolled_on = ${f.enrolled_on}
+        
       WHERE id = ${child.id}`;
     redirect("/children");
   }
