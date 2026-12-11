@@ -21,7 +21,9 @@ export default async function Navbar() {
       {/* Links to Children, Income, Expenses and Dashboard are added here
           as each page is built. The teacher will not get the money links. */}
           <Link href="/children" className={styles.link}>Children</Link>
-
+          {user.role === "admin" && (
+          <Link href="/income" className={styles.link}>Income</Link>
+)}
       <div className={styles.user}>
         <span>
           {user.username} ({user.role})
